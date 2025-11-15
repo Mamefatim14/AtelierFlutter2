@@ -23,11 +23,16 @@ class MainApp extends StatelessWidget {
                   color: Colors.greenAccent,
                   borderRadius: BorderRadius.circular(15),
                 ),
-                child: Text(
-                  'Boite stylisée avec Container',
-                  style: TextStyle(color: Colors.white, fontSize: 18),
+                child: Column(
+                  children: [
+                    Text("Boite stylisée avec Container",
+                    style: TextStyle(color: Colors.white,fontSize: 18)),
+                    Text("Hello Flutter",
+                    style: TextStyle(color: Colors.white,fontSize: 15)),
+                  ],
                 ),
-              ),
+                ),
+              
 
               Stack(
                 alignment: Alignment.topRight,
@@ -58,9 +63,9 @@ class MainApp extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  Text("Bonjour c'est Fatou Dione",style: TextStyle(fontSize: 25)),
+                  Text("Mon application flutter",style: TextStyle(fontSize: 25)),
                   SizedBox(height: 20),
-                  Text("Welcome to Fluterr", style: TextStyle(fontSize: 18)),
+                  Text("Welcome to Flutter", style: TextStyle(fontSize: 18)),
                   Icon(Icons.thumb_up,color: Colors.green,size: 40),
                 ],
               ),
