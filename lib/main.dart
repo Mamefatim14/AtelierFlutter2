@@ -20,8 +20,8 @@ class MainApp extends StatelessWidget {
                 margin: EdgeInsets.all(20),
                 padding: EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: Colors.blueAccent,
-                  borderRadius: BorderRadius.circular(12),
+                  color: Colors.greenAccent,
+                  borderRadius: BorderRadius.circular(15),
                 ),
                 child: Text(
                   'Boite stylisée avec Container',
